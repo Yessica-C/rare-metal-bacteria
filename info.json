@@ -1,6 +1,6 @@
 {
     "name": "rare-metal-bacteria",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "title": "Rare Metal Bacteria",
     "author": "Yessica_ (Liz Kazimiera)",
     "dependencies": [
@@ -8,7 +8,7 @@
         "space-age",
         "Krastorio2-spaced-out"
     ],
-    "description": "Adds a rare metal bacteria to the Gleba",
+    "description": "Adds an expensive rare metal bacteria to Gleba, for use with Krastorio 2 Spaced Out",
     "factorio_version": "2.1",
     "space_travel_required": true
 }

@@ -87,6 +87,11 @@ data:extend({
     }
 })
 
+table.insert(data.raw.technology["bacteria-cultivation"].effects,{
+    type = "unlock-recipe",
+    recipe = "rare-metal-bacteria"
+})
+
 table.insert(data.raw.technology["bacteria-cultivation"].effects, {
     type = "unlock-recipe",
     recipe = "rare-metal-bacteria-cultivation"
