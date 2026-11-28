@@ -87,7 +87,8 @@ data:extend({
     }
 })
 
-table.insert(data.raw.technology["bacteria-cultivation"].effects,{
+-- Add bacteria recipes to cultivation research unlock.
+table.insert(data.raw.technology["bacteria-cultivation"].effects, {
     type = "unlock-recipe",
     recipe = "rare-metal-bacteria"
 })
@@ -95,4 +96,11 @@ table.insert(data.raw.technology["bacteria-cultivation"].effects,{
 table.insert(data.raw.technology["bacteria-cultivation"].effects, {
     type = "unlock-recipe",
     recipe = "rare-metal-bacteria-cultivation"
+})
+
+-- Add processed rare metals to K2 Spaced Out's bio processing units recipe.
+table.insert(data.raw.recipe["kr-bio-processing-circuit"].ingredients, {
+    type = "item",
+    name = "kr-rare-metals",
+    amount = 3
 })
